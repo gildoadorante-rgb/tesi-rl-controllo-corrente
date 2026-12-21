@@ -1,0 +1,77 @@
+{
+ "PI + correzione appresa": {
+  "semi": 3,
+  "nominale": {
+   "finale_media": -2.3576529649524516,
+   "finale_std": 0.027179227231012775,
+   "migliore_media": -2.318191215923411,
+   "finale_semi": [
+    -2.34,
+    -2.337,
+    -2.396
+   ]
+  },
+  "reale": {
+   "finale_media": -2.739331823935902,
+   "finale_std": 0.03967638912589999,
+   "migliore_media": -2.6922937959602464,
+   "finale_semi": [
+    NaN,
+    -2.7,
+    -2.779
+   ]
+  }
+ },
+ "LQR + correzione appresa (rand.)": {
+  "semi": 3,
+  "nominale": {
+   "finale_media": -2.3523850878930914,
+   "finale_std": 0.026052258686985838,
+   "migliore_media": -2.2200054335948294,
+   "finale_semi": [
+    -2.351,
+    -2.385,
+    -2.321
+   ]
+  },
+  "reale": {
+   "finale_media": -2.588921395995335,
+   "finale_std": 0.03392910436849803,
+   "migliore_media": -2.5490770514918446,
+   "finale_semi": [
+    -2.588,
+    -2.631,
+    -2.548
+   ]
+  }
+ },
+ "LQR + correzione e critico Riccati (rand.)": {
+  "semi": 3,
+  "nominale": {
+   "finale_media": -2.2850941496888626,
+   "finale_std": 0.013418089632155334,
+   "migliore_media": -2.2200054335948294,
+   "finale_semi": [
+    -2.266,
+    -2.296,
+    -2.293
+   ]
+  },
+  "reale": {
+   "finale_media": -2.5604409496942604,
+   "finale_std": 0.016047902995402107,
+   "migliore_media": -2.544392275028289,
+   "finale_semi": [
+    -2.55,
+    -2.583,
+    -2.548
+   ]
+  }
+ },
+ "riferimenti": {
+  "LQR": -2.2200059189215935,
+  "PI": -2.5610572815333708,
+  "LQR_reale": -2.5664244835615992,
+  "PI_reale": -4.4106433306759
+ }
+}

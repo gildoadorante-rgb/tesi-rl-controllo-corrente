@@ -1,0 +1,21 @@
+{
+ "rho": 2.818382931264455,
+ "qd": 0.0,
+ "specifiche": "sovra<=5%, assest 2% <=1 ms, |e|<0.1% In dopo 5 ms",
+ "esito": {
+  "fermo": {
+   "sovra_pc": 3.915014548234197,
+   "assest_ms": 1.0,
+   "errore_dopo_5ms_pc": 4.22380116009781e-09
+  },
+  "3000rpm": {
+   "sovra_pc": 3.5371879183168975,
+   "assest_ms": 1.0,
+   "errore_dopo_5ms_pc": 8.569971016367703e-09
+  }
+ },
+ "rho_ok": [
+  0.001,
+  2.818382931264455
+ ]
+}

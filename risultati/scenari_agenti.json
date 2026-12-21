@@ -1,0 +1,194 @@
+{
+ "1) 0,5 In, fermo | PI": {
+  "costo": 0.7484842972023421,
+  "divergenza": 0.0,
+  "sovra_pc": 0.16634822522434423,
+  "assest_ms": 0.875,
+  "errore_5ms_pc": 0.03033169552055993,
+  "id_max_A": 0.0
+ },
+ "1) 0,5 In, fermo | LQR": {
+  "costo": 0.7208842879526148,
+  "divergenza": 0.0,
+  "sovra_pc": 3.915014548234197,
+  "assest_ms": 1.0,
+  "errore_5ms_pc": 4.22380116009781e-09,
+  "id_max_A": 0.0
+ },
+ "1) 0,5 In, fermo | TD3 tensione intera": {
+  "costo": 2474.906797283172,
+  "divergenza": 1.0,
+  "sovra_pc": 710.8439323395837,
+  "assest_ms": 0.875,
+  "errore_5ms_pc": Infinity,
+  "id_max_A": 0.9826356891099228
+ },
+ "1) 0,5 In, fermo | TD3, PI + correzione appresa": {
+  "costo": 0.7834165406630739,
+  "divergenza": 0.0,
+  "sovra_pc": 2.559825021932438,
+  "assest_ms": 20.125,
+  "errore_5ms_pc": 1.5724254238718631,
+  "id_max_A": 0.25644280058351543
+ },
+ "1) 0,5 In, fermo | TD3, LQR + correzione appresa (rand.)": {
+  "costo": 0.720884313328716,
+  "divergenza": 0.0,
+  "sovra_pc": 3.9188369235951592,
+  "assest_ms": 1.0,
+  "errore_5ms_pc": 4.186297500623917e-09,
+  "id_max_A": 0.00029514707725648674
+ },
+ "1) 0,5 In, fermo | TD3, LQR + correzione e critico Riccati (rand.)": {
+  "costo": 0.720884313328716,
+  "divergenza": 0.0,
+  "sovra_pc": 3.9188369235951592,
+  "assest_ms": 1.0,
+  "errore_5ms_pc": 4.186297500623917e-09,
+  "id_max_A": 0.00029514707725648674
+ },
+ "2) In, 3000 rpm | PI": {
+  "costo": 3.196028047483462,
+  "divergenza": 0.0,
+  "sovra_pc": 3.335770311033359,
+  "assest_ms": 1.75,
+  "errore_5ms_pc": 1.1069877839164566,
+  "id_max_A": 1.2763348785737734
+ },
+ "2) In, 3000 rpm | LQR": {
+  "costo": 2.8945105429095386,
+  "divergenza": 0.0,
+  "sovra_pc": 3.5371879183168975,
+  "assest_ms": 1.0,
+  "errore_5ms_pc": 8.569971016367703e-09,
+  "id_max_A": 0.2292926668177352
+ },
+ "2) In, 3000 rpm | TD3 tensione intera": {
+  "costo": 2436.853194834711,
+  "divergenza": 1.0,
+  "sovra_pc": 260.1667285165256,
+  "assest_ms": 1.5,
+  "errore_5ms_pc": Infinity,
+  "id_max_A": 34.55927512687311
+ },
+ "2) In, 3000 rpm | TD3, PI + correzione appresa": {
+  "costo": 3.0111629267573887,
+  "divergenza": 0.0,
+  "sovra_pc": 2.530114571712727,
+  "assest_ms": 20.125,
+  "errore_5ms_pc": 2.419564051572388,
+  "id_max_A": 0.364023348220844
+ },
+ "2) In, 3000 rpm | TD3, LQR + correzione appresa (rand.)": {
+  "costo": 2.8945106286445186,
+  "divergenza": 0.0,
+  "sovra_pc": 3.540930846918644,
+  "assest_ms": 1.0,
+  "errore_5ms_pc": 8.807836945245631e-09,
+  "id_max_A": 0.22909909108682913
+ },
+ "2) In, 3000 rpm | TD3, LQR + correzione e critico Riccati (rand.)": {
+  "costo": 2.8945106286445186,
+  "divergenza": 0.0,
+  "sovra_pc": 3.540930846918644,
+  "assest_ms": 1.0,
+  "errore_5ms_pc": 8.807836945245631e-09,
+  "id_max_A": 0.22909909108682913
+ },
+ "3) In, 3000 rpm, impianto reale | PI": {
+  "costo": 4.92639355149994,
+  "divergenza": 0.0,
+  "sovra_pc": 2.114057091118382,
+  "assest_ms": 7.375,
+  "errore_5ms_pc": 9.183668668007089,
+  "id_max_A": 1.6708133127893134
+ },
+ "3) In, 3000 rpm, impianto reale | LQR": {
+  "costo": 3.3279277411075427,
+  "divergenza": 0.0,
+  "sovra_pc": 11.897324143407118,
+  "assest_ms": 1.5,
+  "errore_5ms_pc": 0.004398214368872782,
+  "id_max_A": 0.7641789615805724
+ },
+ "3) In, 3000 rpm, impianto reale | TD3 tensione intera": {
+  "costo": 2393.6781936853167,
+  "divergenza": 1.0,
+  "sovra_pc": 199.5376806469145,
+  "assest_ms": 1.875,
+  "errore_5ms_pc": Infinity,
+  "id_max_A": 34.720531882212455
+ },
+ "3) In, 3000 rpm, impianto reale | TD3, PI + correzione appresa": {
+  "costo": 3.4412675086005846,
+  "divergenza": 0.0,
+  "sovra_pc": 9.14050002489477,
+  "assest_ms": 20.125,
+  "errore_5ms_pc": 2.4795720784819033,
+  "id_max_A": 0.6441701579260916
+ },
+ "3) In, 3000 rpm, impianto reale | TD3, LQR + correzione appresa (rand.)": {
+  "costo": 3.328038697798247,
+  "divergenza": 0.0,
+  "sovra_pc": 11.901298270048223,
+  "assest_ms": 1.5,
+  "errore_5ms_pc": 0.004401614353873732,
+  "id_max_A": 0.764081704264716
+ },
+ "3) In, 3000 rpm, impianto reale | TD3, LQR + correzione e critico Riccati (rand.)": {
+  "costo": 3.328038697798247,
+  "divergenza": 0.0,
+  "sovra_pc": 11.901298270048223,
+  "assest_ms": 1.5,
+  "errore_5ms_pc": 0.004401614353873732,
+  "id_max_A": 0.764081704264716
+ },
+ "4) -In -> +In, 6000 rpm, impianto reale | PI": {
+  "costo": 48.12026685066967,
+  "divergenza": 0.0,
+  "sovra_pc": 0.743561504377821,
+  "assest_ms": 11.75,
+  "errore_5ms_pc": 44.61289564441471,
+  "id_max_A": 1.59257185067045
+ },
+ "4) -In -> +In, 6000 rpm, impianto reale | LQR": {
+  "costo": 16.748095907554827,
+  "divergenza": 0.0,
+  "sovra_pc": 1.6237487441670195,
+  "assest_ms": 1.875,
+  "errore_5ms_pc": 0.014999860573931061,
+  "id_max_A": 2.5060904979868996
+ },
+ "4) -In -> +In, 6000 rpm, impianto reale | TD3 tensione intera": {
+  "costo": 2388.7406948435396,
+  "divergenza": 1.0,
+  "sovra_pc": -3.7507434644256543,
+  "assest_ms": 2.0,
+  "errore_5ms_pc": Infinity,
+  "id_max_A": 16.49758320866436
+ },
+ "4) -In -> +In, 6000 rpm, impianto reale | TD3, PI + correzione appresa": {
+  "costo": 19.01449765440191,
+  "divergenza": 0.0,
+  "sovra_pc": 0.20911745864506948,
+  "assest_ms": 2.125,
+  "errore_5ms_pc": 1.8427506144933974,
+  "id_max_A": 1.433353478877541
+ },
+ "4) -In -> +In, 6000 rpm, impianto reale | TD3, LQR + correzione appresa (rand.)": {
+  "costo": 16.66771229463863,
+  "divergenza": 0.0,
+  "sovra_pc": 1.6331197413908427,
+  "assest_ms": 1.875,
+  "errore_5ms_pc": 0.014998238719215271,
+  "id_max_A": 2.5608789039953286
+ },
+ "4) -In -> +In, 6000 rpm, impianto reale | TD3, LQR + correzione e critico Riccati (rand.)": {
+  "costo": 16.66771229463863,
+  "divergenza": 0.0,
+  "sovra_pc": 1.6331197413908427,
+  "assest_ms": 1.875,
+  "errore_5ms_pc": 0.014998238719215271,
+  "id_max_A": 2.5608789039953286
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "500": {
+  "banda_misura_Hz": 421.79282619578026,
+  "banda_modello_Hz": 670.2296299086656,
+  "picco_misura_dB": [
+   0.1,
+   0.2
+  ],
+  "picco_modello_dB": -0.0
+ },
+ "600": {
+  "banda_misura_Hz": 724.0096629900397,
+  "banda_modello_Hz": 1150.452777617599,
+  "picco_misura_dB": [
+   0.1,
+   0.2,
+   0.3
+  ],
+  "picco_modello_dB": 0.4
+ },
+ "700": {
+  "banda_misura_Hz": 782.1050707268556,
+  "banda_modello_Hz": 1566.577025954521,
+  "picco_misura_dB": [
+   0.2,
+   0.3
+  ],
+  "picco_modello_dB": 3.3
+ }
+}

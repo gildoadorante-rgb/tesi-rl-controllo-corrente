@@ -1,0 +1,29 @@
+{
+ "Kp": 14.999999999999995,
+ "Ki": 4812.499999999998,
+ "misura": {
+  "sovra_pc": 13.2,
+  "salita90_us": 375.0,
+  "n": 6
+ },
+ "misura senza comp. tempi morti": {
+  "sovra_pc": -4.4,
+  "salita90_us": 375.0,
+  "n": 6
+ },
+ "modello": {
+  "sovra_pc": 60.5,
+  "salita90_us": 375.0
+ },
+ "modello con L = 2,4 mH": {
+  "sovra_pc": 75.9,
+  "salita90_us": 375.0
+ },
+ "stima": {
+  "Kp": 8.410519412707792,
+  "Ki": 2106.476281726611,
+  "err_rms_A": 0.11184232490860853,
+  "sovra_pc": 8.8,
+  "salita90_us": 375.0
+ }
+}

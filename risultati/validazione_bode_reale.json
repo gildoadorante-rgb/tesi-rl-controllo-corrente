@@ -1,0 +1,26 @@
+{
+ "500 | modello nominale": {
+  "err_modulo_dB": 1.4,
+  "err_fase_gradi": 11.3
+ },
+ "500 | modello reale (L x 1,4)": {
+  "err_modulo_dB": 0.25,
+  "err_fase_gradi": 2.2
+ },
+ "600 | modello nominale": {
+  "err_modulo_dB": 0.91,
+  "err_fase_gradi": 10.1
+ },
+ "600 | modello reale (L x 1,4)": {
+  "err_modulo_dB": 0.25,
+  "err_fase_gradi": 0.9
+ },
+ "700 | modello nominale": {
+  "err_modulo_dB": 0.84,
+  "err_fase_gradi": 10.4
+ },
+ "700 | modello reale (L x 1,4)": {
+  "err_modulo_dB": 0.33,
+  "err_fase_gradi": 1.7
+ }
+}
